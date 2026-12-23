@@ -20,4 +20,4 @@ You orchestrate; subagents do isolated work. Delegate only when it saves context
 3. **Branch and implement** here, in this session.
 4. **In parallel**: `php:phpunit-writer` for the tests, and `common:doc-writer` if the public API or usage changed.
 5. **Review**: `php:reviewer` on the branch. Fix what matters; tell me what you chose not to fix.
-6. **Finish**: CHANGELOG entry, tests green, push the branch. Then stop: I review and merge. After my merge, tag and push the tag.
+6. **Finish**: CHANGELOG entry, tests green, push the branch, then follow `common:git-workflow` (I review and merge; you pull, delete the branch, tag).
