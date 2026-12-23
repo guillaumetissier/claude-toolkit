@@ -6,7 +6,7 @@
     {
       "name": "common",
       "source": "./plugins/common",
-      "description": "Shared across project types: SemVer/CHANGELOG rules, documentation style, doc subagent."
+      "description": "Shared across project types: Git workflow, SemVer/CHANGELOG rules, documentation style, doc subagent."
     },
     {
       "name": "php",

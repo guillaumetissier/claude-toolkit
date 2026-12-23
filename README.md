@@ -6,7 +6,7 @@ Claude Code plugins (skills and subagents), one plugin per project type, install
 
 | Plugin | Content |
 |---|---|
-| `common` | Shared by every plugin: skills `semver-changelog`, `doc-style` · subagent `doc-writer` |
+| `common` | Shared by every plugin: skills `git-workflow`, `semver-changelog`, `doc-style` · subagent `doc-writer` |
 | `php` | `/php:dev` workflow · skills `conventions`, `unit-test` · subagents `phpunit-writer`, `reviewer` · installs `common` automatically |
 
 ## Install
