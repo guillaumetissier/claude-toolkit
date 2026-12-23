@@ -1,0 +1,9 @@
+{
+  "name": "php",
+  "version": "0.1.0",
+  "description": "PHP package development: /php:dev workflow, PHP and unit test conventions, test and review subagents.",
+  "author": { "name": "Guillaume Tissier" },
+  "license": "MIT",
+  "keywords": ["php", "phpunit", "symfony", "packagist"],
+  "dependencies": ["common"]
+}

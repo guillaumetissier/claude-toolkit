@@ -1,0 +1,17 @@
+{
+  "name": "claude-toolkit",
+  "description": "Claude Code plugins (skills and subagents) per project type.",
+  "owner": { "name": "Guillaume Tissier" },
+  "plugins": [
+    {
+      "name": "common",
+      "source": "./plugins/common",
+      "description": "Shared across project types: SemVer/CHANGELOG rules, documentation style, doc subagent."
+    },
+    {
+      "name": "php",
+      "source": "./plugins/php",
+      "description": "PHP package development: /php:dev workflow, PHP and unit test conventions, test and review subagents. Installs common."
+    }
+  ]
+}

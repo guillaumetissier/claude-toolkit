@@ -1,0 +1,37 @@
+# claude-toolkit
+
+Claude Code plugins (skills and subagents), one plugin per project type, installed per project.
+
+## Plugins
+
+| Plugin | Content |
+|---|---|
+| `common` | Shared by every plugin: skills `semver-changelog`, `doc-style` · subagent `doc-writer` |
+| `php` | `/php:dev` workflow · skills `conventions`, `unit-test` · subagents `phpunit-writer`, `reviewer` · installs `common` automatically |
+
+## Install
+
+Add the marketplace once:
+
+```
+/plugin marketplace add guillaumetissier/claude-toolkit
+```
+
+Then, inside a project, enable the plugin for that project only:
+
+```
+/plugin install php@claude-toolkit --scope project
+```
+
+## Usage
+
+```
+/php:dev Add a toArray() method to the Foo class
+```
+
+## Validate
+
+```
+claude plugin validate . --strict
+claude plugin validate plugins/php --strict
+```

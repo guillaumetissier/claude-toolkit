@@ -1,0 +1,8 @@
+{
+  "name": "common",
+  "version": "0.1.0",
+  "description": "Shared across project types: SemVer/CHANGELOG rules, documentation style, doc subagent.",
+  "author": { "name": "Guillaume Tissier" },
+  "license": "MIT",
+  "keywords": ["semver", "changelog", "documentation"]
+}
