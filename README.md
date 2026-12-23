@@ -35,3 +35,21 @@ Then, inside a project, enable the plugin for that project only:
 claude plugin validate . --strict
 claude plugin validate plugins/php --strict
 ```
+
+## Versioning
+
+One version for the whole repository, following [SemVer](https://semver.org/).
+
+On each release, use the same number in:
+- `version` of every `plugins/*/.claude-plugin/plugin.json`, even for a plugin that did not change;
+- the `CHANGELOG.md` section `[x.y.z] - YYYY-MM-DD`;
+- the annotated tag `vX.Y.Z`.
+
+| Change | Bump |
+|---|---|
+| Rename or remove a skill or subagent, or change what it expects | MAJOR |
+| Add a skill, subagent or rule | MINOR |
+| Reword or fix an existing rule | PATCH |
+| README, CI or tooling only | none: entry under `[Unreleased]` |
+
+While in `0.x`, breaking changes may still happen in MINOR versions.
